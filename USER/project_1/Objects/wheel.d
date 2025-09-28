@@ -1,0 +1,9 @@
+.\objects\wheel.o: src\WHEEL.c
+.\objects\wheel.o: src\WHEEL.h
+.\objects\wheel.o: C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include\stm32f4xx.h
+.\objects\wheel.o: ..\..\CORE\core_cm4.h
+.\objects\wheel.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\wheel.o: ..\..\CORE\core_cmInstr.h
+.\objects\wheel.o: ..\..\CORE\core_cmFunc.h
+.\objects\wheel.o: ..\..\CORE\core_cmSimd.h
+.\objects\wheel.o: C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include\system_stm32f4xx.h

@@ -1,0 +1,9 @@
+.\objects\dht11.o: src\DHT11.c
+.\objects\dht11.o: src\DHT11.h
+.\objects\dht11.o: C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include\stm32f4xx.h
+.\objects\dht11.o: ..\..\CORE\core_cm4.h
+.\objects\dht11.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\dht11.o: ..\..\CORE\core_cmInstr.h
+.\objects\dht11.o: ..\..\CORE\core_cmFunc.h
+.\objects\dht11.o: ..\..\CORE\core_cmSimd.h
+.\objects\dht11.o: C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include\system_stm32f4xx.h

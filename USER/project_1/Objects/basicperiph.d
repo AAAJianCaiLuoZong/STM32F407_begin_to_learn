@@ -1,0 +1,9 @@
+.\objects\basicperiph.o: src\basicperiph.c
+.\objects\basicperiph.o: src\basicperiph.h
+.\objects\basicperiph.o: C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include\stm32f4xx.h
+.\objects\basicperiph.o: ..\..\CORE\core_cm4.h
+.\objects\basicperiph.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\basicperiph.o: ..\..\CORE\core_cmInstr.h
+.\objects\basicperiph.o: ..\..\CORE\core_cmFunc.h
+.\objects\basicperiph.o: ..\..\CORE\core_cmSimd.h
+.\objects\basicperiph.o: C:\Keil_v5\ARM\PACK\Keil\STM32F4xx_DFP\1.0.8\Device\Include\system_stm32f4xx.h
