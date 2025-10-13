@@ -34,7 +34,43 @@
 
 int main()
 {
-#if 1  //超声波测试（利用串口通讯给电脑发送数据）
+
+#if 1	//GY39实验
+	InLedInit();
+	Uart1Init(115200);		//初始化串口1用于与PC通信
+	Uart3Init(9600);		//初始化串口3用于与GY39通信
+	char cmd[3] = {0xA5,0x83,0x28};	//采集所有数据
+	UsartSendDatas(USART3,cmd,3);	//发送指令给GY39
+	GY39GetDatas();
+#endif
+
+#if 0	//蓝牙实验
+	InLedInit();
+	Uart3Init(9600);		//初始化串口3用于与蓝牙通信
+	while(1)
+	{
+		UsartSendDatas(USART3,"Hello",5);
+	}
+#endif	
+
+#if 0	//US100超声波串口测距实验
+	Uart1Init(115200);		//初始化串口1用于与PC通信
+	Uart2Init(9600);		//初始化串口2用于与US100通信
+	while(1)
+	{
+		USART_SendData(USART2,0x55);		//向US100发送0x55指令启动测距功能
+
+		while(US100DataNum != 2);			//等待US100发送两个字节的数据
+
+		u16 distance = US100Datas[0] * 256 + US100Datas[1];	//US100Datas[0] << 8 | US100Datas[1]
+
+		printf("Distance = %4d(mm)\r\n",distance);
+
+		US100DataNum = 0;
+	}
+#endif	
+
+#if 0  //超声波测试（利用串口通讯给电脑发送数据）
 	InLedInit();
 	TIM12_init(84,0xFFFF);	//初始化定时器12
 	US100_Init();			//US100 GPIO初始化
